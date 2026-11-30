@@ -79,3 +79,44 @@ es:
       SCORE: "Puntuación"
       POST_COUNT: "Número de entradas"
       OPEN_POST: "Abrir entrada"
+
+fr:
+  THEME_QUARK2:
+    ERROR:
+      BACK_HOME: "Retour à l'accueil"
+    BLOG:
+      ITEM:
+        NEXT_POST: "Article suivant"
+        PREV_POST: "Article précédent"
+    SIDEBAR:
+      RELATED_POSTS:
+        HEADLINE: "Articles similaires"
+      RANDOM_ARTICLE:
+        HEADLINE: "J'ai de la chance"
+        FEELING_LUCKY: "Lire un article au hasard"
+      POPULAR_TAGS:
+        HEADLINE: "Étiquettes populaires"
+      ARCHIVES:
+        HEADLINE: "Archives"
+      SYNDICATE:
+        HEADLINE: "S'abonner"
+    THEME_TOGGLE:
+      LABEL: "Apparence"
+      AUTO: "Auto"
+      LIGHT: "Clair"
+      DARK: "Sombre"
+      # %s est le mode actuel (Auto / Clair / Sombre). La phrase entière est
+      # traduisible afin que l'ordre des mots puisse différer de l'anglais.
+      ARIA_LABEL: "Apparence : %s"
+      TITLE: "Apparence : %s (cliquer pour changer)"
+    ARIA:
+      PRIMARY_NAV: "Principale"
+      MOBILE_NAV: "Mobile"
+      MENU: "Menu"
+      OPEN_MENU: "Ouvrir le menu"
+      BREADCRUMB: "Fil d'Ariane"
+      PAGINATION: "Pagination"
+      POST_NAVIGATION: "Navigation des articles"
+      SCORE: "Score"
+      POST_COUNT: "Nombre d'articles"
+      OPEN_POST: "Ouvrir l'article"
