@@ -10,3 +10,8 @@
     width: auto;
     display: block;
 }
+
+/* Cache la mention « Grav … by Trilby Media » en bas de page */
+#footer {
+    display: none;
+}
