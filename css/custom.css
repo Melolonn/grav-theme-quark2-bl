@@ -96,3 +96,15 @@ h3.event-price, h3.event-organizers { margin: 0 0 0.35rem; }
 
 /* Événements : même largeur pour les trois icônes, pour aligner les textes */
 .event-article h3 .fa { width: 1.5rem; }
+
+/* Téléphone : colonne de la date assez large pour ne pas couper les mots */
+@media (max-width: 600px) {
+    /* largeur de la date, puis largeur du reste */
+    .events-container .events-listing .event-article .event div.event-left-column { width: 3.5rem; margin-right: 0.75rem; }
+    .events-container .events-listing .event-article .event div.event-right-column { width: calc(100% - 4.25rem); }
+    /* interdit de couper au milieu d'un mot */
+    .event-left-column time.event-datetime { margin-right: 0 !important; overflow-wrap: normal; }
+    /* jour et mois un peu plus petits */
+    .event-datetime span.event-day { font-size: 1.25rem !important; }
+    .event-datetime span.event-month { font-size: 0.9rem !important; }
+}
