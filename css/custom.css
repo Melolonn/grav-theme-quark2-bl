@@ -105,6 +105,5 @@ h3.event-price, h3.event-organizers { margin: 0 0 0.35rem; }
     /* interdit de couper au milieu d'un mot */
     .event-left-column time.event-datetime { margin-right: 0 !important; overflow-wrap: normal; }
     /* jour et mois un peu plus petits */
-    .event-datetime span.event-day { font-size: 1.25rem !important; }
-    .event-datetime span.event-month { font-size: 0.9rem !important; }
+    .event-datetime span.event-day { font-size: 1.5rem !important; }
 }
