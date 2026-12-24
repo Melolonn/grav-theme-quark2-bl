@@ -110,5 +110,5 @@ h3.event-price, h3.event-organizers { margin: 0 0 0.35rem; }
 
 /* Ordinateur : taille du jour et du numéro */
 @media (min-width: 601px) {
-    .event-datetime span.event-day { font-size: 2rem !important; }
+    .event-datetime span.event-day { font-size: 2.2rem !important; }
 }
