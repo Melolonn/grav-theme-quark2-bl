@@ -92,4 +92,4 @@ h3.event-price, h3.event-organizers { margin: 0 0 0.35rem; }
 .event-location-name:focus + .event-address { display: inline; }
 
 /* Icônes vides au lieu de pleines : 400 = « regular ». Pour les pleines : 900 = « solid » */
-.fa { --fa-style: 400; }
+:where(.fa) { --fa-style: 400; }
