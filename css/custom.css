@@ -10,3 +10,18 @@
     width: auto;
     display: block;
 }
+
+/* Cache la mention « Grav … by Trilby Media » en bas de page */
+#footer {
+    display: none;
+}
+
+/* Un titre ## juste après un titre # garde le style normal :
+   le thème en fait un sous-titre rose, sans sa petite barre */
+h1 + h2 {
+    margin-top: 0.5em;
+    color: var(--q2-text-strong);
+}
+h1 + h2::before {
+    display: block;
+}

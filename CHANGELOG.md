@@ -1,5 +1,27 @@
+# v1.1.33
+## 12/08/2026
+
+1. [](#bugfix)
+    * The theme no longer ships an empty `css/custom.css`, so the one you create is kept when the theme updates instead of being reset [getgrav/grav#4449](https://github.com/getgrav/grav/issues/4449)
+
+# v1.1.32
+## 12/03/2026
+
+1. [](#improved)
+    * Styles the Login plugin's new icon account button (Login 3.13.11): the header shows the user icon and the account name heads the menu [getgrav/grav-plugin-login#358](https://github.com/getgrav/grav-plugin-login/issues/358)
+1. [](#bugfix)
+    * The pagination always links to the first and last page, so with the Pagination plugin's `delta` set you can jump back to the start or to the oldest posts, and the previous and next links have names for screen readers
+
+# v1.1.31
+## 12/01/2026
+
+1. [](#bugfix)
+    * The breadcrumbs follow the Breadcrumbs plugin's Link Trailing setting, so the current page's crumb is a link when it's turned on [getgrav/grav-plugin-breadcrumbs#41](https://github.com/getgrav/grav-plugin-breadcrumbs/issues/41)
+    * A blog post's title no longer links to the post itself on its own page. Titles in the blog list still link, and the post keeps its microformats URL [#37](https://github.com/getgrav/grav-theme-quark2/issues/37)
+    * Blog page links work with Absolute URLs turned on. They were coming out as `https:/example.com/page:2`, which the browser sent to the wrong address [getgrav/grav-plugin-pagination#64](https://github.com/getgrav/grav-plugin-pagination/issues/64)
+
 # v1.1.30
-## 11/29/2026
+## 11/30/2026
 
 1. [](#improved)
     * Styles for the login plugin's account menu: the name in the header opens a dropdown with Profile and Logout that matches the navigation menus in both colour modes, and closes on a click elsewhere or Escape [getgrav/grav-plugin-login#353](https://github.com/getgrav/grav-plugin-login/issues/353)
