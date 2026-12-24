@@ -25,3 +25,21 @@ h1 + h2 {
 h1 + h2::before {
     display: block;
 }
+
+/* Police de l'ancien site : celle du système, partout */
+:root {
+    --pico-font-family-sans-serif: -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+    --pico-font-family-display: var(--pico-font-family-sans-serif);
+}
+
+/* Titres moins gras, lettres moins serrées */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 500;
+    letter-spacing: normal;
+}
+
+/* Événements : titre, lieu, puis prix et orga.
+   clamp(taille sur téléphone, taille qui suit l'écran, taille sur ordinateur) */
+h2.event-title { font-size: clamp(1.5rem, 2.4vw, 1.875rem); }
+h3.event-location { font-size: clamp(1rem, 1.6vw, 1.25rem); }
+h3.event-price, h3.event-organizers { font-size: clamp(0.85rem, 1.3vw, 1.0625rem); }
