@@ -52,3 +52,49 @@ h3.event-price, h3.event-organizers { font-size: clamp(0.85rem, 1.3vw, 1.0625rem
     --q2-link: #e04492;        /* liens */
 }
 :root[data-theme="dark"] .navbar-brand { --q2-text-strong: #ffffff; } /* le logo reste blanc */
+
+/* Liens : pas de soulignement, sauf au survol */
+a { text-decoration: none; }
+a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
+
+/* Événements : infos plus serrées, mais de l'air entre le titre et le lieu */
+.event-title::before { display: none; }  /* petite barre au-dessus du titre */
+.events-container .events-listing .event-article .event .event-right-column h2.event-title { margin: 0.3rem 0 0.7rem; }
+.events-container .events-listing .event-article .event .event-right-column h3.event-location { margin: 0 0 0.35rem; }
+h3.event-price, h3.event-organizers { margin: 0 0 0.35rem; }
+.event-article hr {
+    width: 60%;
+    margin: 0.7rem 0;
+    border-top: 1px dashed var(--q2-border-strong);
+}
+.event-summary, .event-summary p { line-height: 1.5; }
+
+/* Lieu : l'adresse apparaît au survol, ou au toucher sur téléphone */
+.event-location-name[tabindex] {
+    text-decoration: underline dotted;
+    text-underline-offset: 4px;
+    cursor: help;
+}
+.event-address {
+    display: none;
+    margin-left: 0.75rem;
+    font-size: 1rem;
+    font-style: italic;
+}
+.event-location-name:hover + .event-address,
+.event-location-name:focus + .event-address { display: inline; }
+
+/* Icônes vides au lieu de pleines (dessins Lucide, licence ISC) */
+i.fa-map-marker, i.fa-users, i.fa-ticket {
+    display: inline-block;
+    width: 1.1em;
+    height: 1.1em;
+    vertical-align: -0.15em;
+    background: currentColor;
+    -webkit-mask: var(--icone) center / contain no-repeat;
+    mask: var(--icone) center / contain no-repeat;
+}
+i.fa-map-marker::before, i.fa-users::before, i.fa-ticket::before { content: none; }
+i.fa-map-marker { --icone: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0'/%3E%3Ccircle cx='12' cy='10' r='3'/%3E%3C/svg%3E"); }
+i.fa-users { --icone: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2'/%3E%3Cpath d='M16 3.128a4 4 0 0 1 0 7.744'/%3E%3Cpath d='M22 21v-2a4 4 0 0 0-3-3.87'/%3E%3Ccircle cx='9' cy='7' r='4'/%3E%3C/svg%3E"); }
+i.fa-ticket { --icone: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z'/%3E%3Cpath d='M13 5v2M13 11v2M13 17v2'/%3E%3C/svg%3E"); }
