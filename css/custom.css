@@ -112,3 +112,13 @@ h3.event-price, h3.event-organizers { margin: 0 0 0.35rem; }
 @media (min-width: 601px) {
     .event-datetime span.event-day { font-size: 2.2rem !important; }
 }
+
+/* Thème clair : fond gris clair au lieu de blanc */
+:root[data-theme="light"] {
+    --q2-bg: #e7e5e4;          /* fond de la page */
+    --q2-nav-bg: #e7e5e4;      /* fond du menu */
+    --q2-bg-elev: #e7e5e4;     /* fond des blocs et sous-menus */
+    --q2-bg-muted: #d8d6d5;    /* fond au survol */
+    --q2-text-muted: #5c5c5c;  /* textes gris */
+    --q2-link: #b8246e;        /* liens */
+}
