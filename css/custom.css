@@ -26,16 +26,13 @@ h1 + h2::before {
     display: block;
 }
 
-/* Police de l'ancien site : celle du système, partout */
-:root {
-    --pico-font-family-sans-serif: -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+/* Titres : Inter, comme le texte */
+:root[data-theme] {
     --pico-font-family-display: var(--pico-font-family-sans-serif);
 }
-
-/* Titres moins gras, lettres moins serrées */
 h1, h2, h3, h4, h5, h6 {
-    font-weight: 500;
-    letter-spacing: normal;
+    font-weight: 500;        /* moins gras */
+    letter-spacing: normal;  /* lettres moins serrées */
 }
 
 /* Événements : titre, lieu, puis prix et orga.
@@ -43,3 +40,15 @@ h1, h2, h3, h4, h5, h6 {
 h2.event-title { font-size: clamp(1.5rem, 2.4vw, 1.875rem); }
 h3.event-location { font-size: clamp(1rem, 1.6vw, 1.25rem); }
 h3.event-price, h3.event-organizers { font-size: clamp(0.85rem, 1.3vw, 1.0625rem); }
+
+/* Mode sombre : couleurs de l'ancien site */
+:root[data-theme="dark"] {
+    --q2-bg: #181a1b;          /* fond de la page */
+    --q2-nav-bg: #181a1b;      /* fond du menu */
+    --q2-bg-elev: #181a1b;     /* fond des blocs et sous-menus */
+    --q2-bg-muted: #272727;    /* fond au survol */
+    --q2-text: #d4d4d4;        /* texte */
+    --q2-text-strong: #d4d4d4; /* titres */
+    --q2-link: #e04492;        /* liens */
+}
+:root[data-theme="dark"] .navbar-brand { --q2-text-strong: #ffffff; } /* le logo reste blanc */
