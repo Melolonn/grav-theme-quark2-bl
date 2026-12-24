@@ -93,3 +93,6 @@ h3.event-price, h3.event-organizers { margin: 0 0 0.35rem; }
 
 /* Icônes vides au lieu de pleines : 400 = « regular ». Pour les pleines : 900 = « solid » */
 :where(.fa) { --fa-style: 400; }
+
+/* Événements : même largeur pour les trois icônes, pour aligner les textes */
+.event-article h3 .fa { width: 1.5rem; }
