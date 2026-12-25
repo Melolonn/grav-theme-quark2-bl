@@ -135,3 +135,6 @@ h3.event-price, h3.event-organizers { margin: 0 0 0.35rem; }
 
 /* Menu sur téléphone : pas de décalage en plus pour les années */
 .overlay .overlay-menu ul ul ul { margin: 0; padding: 0; border: 0; }
+
+/* Événements : mois abrégé un peu plus grand */
+.event-datetime span.event-month { font-size: 1.15rem !important; }
