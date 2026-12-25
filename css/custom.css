@@ -122,3 +122,16 @@ h3.event-price, h3.event-organizers { margin: 0 0 0.35rem; }
     --q2-text-muted: #5c5c5c;  /* textes gris */
     --q2-link: #b8246e;        /* liens */
 }
+
+/* Menu : afficher les années directement sous le nom de chaque dossier */
+.dropmenu li li > ul { position: static; min-width: 0; padding: 0; border: 0; box-shadow: none; opacity: 1; visibility: inherit; pointer-events: inherit; transform: none; transition: none; }
+.dropmenu li li > ul::before,
+.dropmenu li li.has-children > a::after { display: none; }  /* enlève la petite flèche */
+
+/* Menu : noms des dossiers en petits titres gris, non cliquables */
+.dropmenu li li.has-children > a,
+.overlay .overlay-menu li li.has-children > a { background: none; color: var(--q2-text-muted); font-size: 0.8rem; font-weight: 600; pointer-events: none; }
+.dropmenu li li.has-children > a { padding: 0.5rem 0.875rem 0.15rem; }
+
+/* Menu sur téléphone : pas de décalage en plus pour les années */
+.overlay .overlay-menu ul ul ul { margin: 0; padding: 0; border: 0; }
