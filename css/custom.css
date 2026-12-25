@@ -122,6 +122,7 @@ a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
 /* Date : taille du jour et du mois. Pour le téléphone, voir la partie 7 */
 .event-datetime .event-day { font-size: 2.2rem !important; }
 .event-datetime .event-month { font-size: 1.15rem !important; }
+.events-container .event-datetime .event-time { font-size: 1.1rem !important; }
 
 /* Taille du titre, du lieu, puis du prix et de l'orga :
    clamp(taille sur téléphone, taille qui suit l'écran, taille sur ordinateur) */
