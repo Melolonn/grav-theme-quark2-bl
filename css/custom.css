@@ -164,6 +164,8 @@ h3.event-price, h3.event-organizers { margin: 0 0 0.35rem; }
 .event-location-name:hover + .event-address,
 .event-location-name:focus + .event-address { display: inline; }
 
+/* Page d'un événement : toute la largeur s'il n'y a aucun événement à venir à côté */
+.event-container:not(:has(.events-list)) .event-listing { width: 100% !important; }
 
 /* ===== 7. Événements sur téléphone ===== */
 
