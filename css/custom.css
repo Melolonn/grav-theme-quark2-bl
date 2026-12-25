@@ -177,4 +177,8 @@ h3.event-price, h3.event-organizers { margin: 0 0 0.35rem; }
 
     /* Taille du jour : 1.75rem au plus, sinon « Mer » ne tient plus */
     .event-datetime .event-day { font-size: 1.5rem !important; }
+
+    /* Élargi le texte des pages d'événement qui n'occupait avant que la moitié de l'écran */
+    .event-container .event-listing, .event-container .events-sidebar { float: none; width: 100%; }
 }
+
